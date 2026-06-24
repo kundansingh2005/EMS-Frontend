@@ -11,8 +11,7 @@ function App() {
 
   const [editId, setEditId] = useState(null);
 
-  const API_URL = "http://localhost:5000/employees";
-
+const API_URL = "https://ems-backend-1-lwm1.onrender.com/employees";
   // FETCH EMPLOYEES
   const getEmployees = async () => {
     const response = await fetch(API_URL);
